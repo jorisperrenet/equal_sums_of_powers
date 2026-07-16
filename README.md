@@ -13,7 +13,7 @@ make
 ```
 The solutions will be outputted as `FOUND #...`.
 
-NOTE: the code has mostly been written by Gen AI, not by me personally. Since the validity of the output can easily be verified we can at least be sure that its output is correct. Yet, if the code has become impossible to read, then blame Gen AI and not me.
+**NOTE: the code has mostly been written by Gen AI, not by me personally. Since the validity of the output can easily be verified we can at least be sure that its output is correct. Yet, if the code has become impossible to read, then blame Gen AI and not me.**
 
 As an example, here are all the (7, 4, 4) with a radius larger than 7000 that have been found by this program (so far).
 ```
