@@ -8,7 +8,7 @@ LDLIBS ?=
 OPENMP_FLAG ?= -fopenmp
 SEARCH_744_CPPFLAGS ?= -DLARGE_B_OPT -DCHEAP_FINGERPRINT
 
-TARGETS := search_514_radius search_744_radius
+TARGETS := search_514_radius search_744_radius search_8888_8884
 
 .PHONY: all clean
 
@@ -19,6 +19,9 @@ search_514_radius: search_514_radius.cu
 
 search_744_radius: search_744_radius.cu
 	$(NVCC) $(CPPFLAGS) $(SEARCH_744_CPPFLAGS) $(NVCCFLAGS) $(LDFLAGS) $< $(LDLIBS) -o $@
+
+search_8888_8884: search_8888_8884.cu
+	$(NVCC) $(CPPFLAGS) $(NVCCFLAGS) -arch=native $(LDFLAGS) $< $(LDLIBS) -o $@
 
 clean:
 	$(RM) $(TARGETS)
